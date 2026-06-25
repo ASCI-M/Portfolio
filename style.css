@@ -1,6 +1,7 @@
-.heading{
-    text-align: center;
+body{
      color: black; 
      font-family: Arial;
-
+}
+.heading{
+    text-align: center;
 }
