@@ -3,7 +3,11 @@ body {
     margin: 0;
     padding: 0;
     background-color: #ffffff;
+<<<<<<< HEAD
     color: green;
+=======
+    color: red;
+>>>>>>> experiment/color
 }
 h2 {
     text-align: center;
