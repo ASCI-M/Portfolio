@@ -3,69 +3,56 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Projects | Modit Sanyasi</title>
     <link rel="stylesheet" href="../style.css">
-    <style>
-        .heading {
-            text-align: center;
-            margin-top: 50px;
-        }
-        .projects {
-            display: flex;
-            justify-content: space-around;
-            margin-top: 50px;
-            padding: 20px;
-        }
-        .project1 {
-            width: 200px;
-            height: 200px;
-            background-color: #f0f0f0;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            border-radius: 10px;
-        }
-        
-        
-    </style>
 </head>
 <body>
     <header>
         <div class="nav_bar">
             <ul class="nav_links">
-                <li><a href="../index.html", class="link">Home</a></li>
-                <li><a href="#", class="link">Projects</a></li>
-                <li><a href="contact.html", class="link">Contact</a></li>
+                <li><a href="../index.html" class="link">Home</a></li>
+                <li><a href="#" class="link">Projects</a></li>
+                <li><a href="contact.html" class="link">Contact</a></li>
             </ul>
         </div>
     </header>
-    <div class = "heading">
+
+    <div class="heading">
         <h1>My Projects</h1>
+        <p>A couple of coursework builds so far</p>
     </div>
-    <div>
-        <div class = "projects">
-            <div class = "project1">
-                Project 1
-            </div>
-            <div class = "project1">
-                Project 2
-            </div>
-            <div class = "project1">
-                Project 3
-            </div>
+
+    <div class="projects">
+        <div class="project-card">
+            <h3>MedStore — Pharmacy Management System</h3>
+            <p>A pharmacy stock and sales management system built in Python, covering inventory tracking, sales
+            records, and basic reporting. Submitted as first-year coursework with an accompanying viva.</p>
+            <ul class="project-tags">
+                <li>Python</li>
+                <li>File I/O</li>
+            </ul>
+            <!-- TODO: replace with actual repo link -->
+            <a href="https://github.com/ASCI-M" class="project-link">View on GitHub &rarr;</a>
         </div>
-        <div class = "projects">
-            <div class = "project1">
-                Project 4
-            </div>
-            <div class = "project1">
-                Project 5
-            </div>
-    
-            <div class = "project1">
-                Project 6
-            </div>
+
+        <div class="project-card">
+            <h3>SubscriptionGUI — Subscription Manager</h3>
+            <p>A desktop subscription management app built with Java Swing. Uses CardLayout for screen navigation,
+            DefaultTableModel to display and update records in a table, and file I/O for persistence. Submitted as
+            first-year coursework with an accompanying viva.</p>
+            <ul class="project-tags">
+                <li>Java</li>
+                <li>Swing</li>
+                <li>CardLayout</li>
+            </ul>
+            <!-- TODO: replace with actual repo link -->
+            <a href="https://github.com/ASCI-M" class="project-link">View on GitHub &rarr;</a>
         </div>
+
+        
     </div>
+    <footer>
+        <p>&copy; 2026 Modit Sanyasi</p>
+    </footer>
 </body>
 </html>
